@@ -1,0 +1,15 @@
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & bytecode
+venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite database & uploaded files
+*.db
+*.bak
+uploads/*
+!uploads/.gitkeep
